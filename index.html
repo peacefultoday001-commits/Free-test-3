@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d42">
+<title>RSCIT JANUARY 2027 – PRO MOCK TEST (301–427)</title>
+<style>
+:root{--navy:#101d42;--navy2:#172b59;--blue:#2859d8;--blue2:#3978f6;--ink:#17233f;--muted:#68758f;--line:#e4eaf4;--bg:#f3f6fc;--green:#15965b;--greenbg:#e8f8ef;--red:#d83d4d;--redbg:#fff0f1;--gray:#8792a6;--shadow:0 18px 55px rgba(18,37,78,.12)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 15% 0%,#e7efff 0,transparent 32%),var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Devanagari","Mangal",sans-serif;line-height:1.55}
+button{font:inherit;cursor:pointer}
+.app{max-width:1180px;margin:auto;padding:24px 18px 44px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;color:#fff;background:linear-gradient(120deg,var(--navy),#244a9d);padding:18px 22px;border-radius:22px;box-shadow:var(--shadow);margin-bottom:22px}
+.brand{display:flex;align-items:center;gap:12px}.brandmark{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#7db2ff,#fff);display:grid;place-items:center;color:#17346d;font-weight:900;font-size:20px}
+.brand h1{font-size:16px;margin:0;letter-spacing:.2px}.brand p{margin:2px 0 0;color:#cbd9ff;font-size:12px}
+.pill{border:1px solid #ffffff42;background:#ffffff15;border-radius:99px;padding:7px 12px;font-size:12px;white-space:nowrap}
+.panel{background:#ffffffeb;border:1px solid #e6ecf7;border-radius:24px;box-shadow:var(--shadow);padding:clamp(18px,3vw,30px)}
+.welcome{max-width:850px;margin:32px auto;text-align:center;overflow:hidden;position:relative}
+.welcome:before{content:"";position:absolute;width:260px;height:260px;right:-100px;top:-130px;background:#dce8ff;border-radius:50%;z-index:0}
+.welcome>*{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);background:#edf3ff;border-radius:99px;padding:7px 13px;font-size:12px;font-weight:800;letter-spacing:.7px}
+.welcome h2{font-size:clamp(26px,5vw,42px);line-height:1.2;color:var(--navy);margin:18px 0 8px}
+.subtitle{font-size:17px;color:var(--muted);margin:0 0 24px}
+.info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px 0}
+.info{padding:17px 10px;background:linear-gradient(145deg,#f7f9ff,#edf3ff);border:1px solid #e1eaff;border-radius:17px}
+.info strong{display:block;color:var(--navy);font-size:25px}.info span{font-size:12px;color:var(--muted)}
+.primary{border:0;color:#fff;background:linear-gradient(110deg,#2350c8,#3c7cf7);padding:14px 30px;border-radius:14px;font-weight:800;box-shadow:0 9px 24px #2e63db45;transition:.2s}
+.primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px #2e63db55}
+.secondary{border:1px solid #dbe4f3;background:#f6f8fc;color:var(--navy);padding:11px 18px;border-radius:12px;font-weight:700}
+.muted-note{font-size:12px;color:var(--muted);margin:16px auto 0;max-width:680px}
+.notice{margin:14px 0;padding:12px 14px;border-radius:13px;background:#fff8e7;border:1px solid #f2dfaa;color:#795515;font-size:13px;text-align:left}
+.notice strong{color:#65430a}
+.hidden{display:none!important}
+.dashboard{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:15px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:15px;padding:12px 13px;min-width:0}
+.stat span{display:block;color:var(--muted);font-size:11px}.stat strong{font-size:21px;color:var(--navy);font-variant-numeric:tabular-nums}
+.progress-wrap{background:#fff;border:1px solid var(--line);padding:13px 16px;border-radius:15px;margin-bottom:16px}
+.progress-head{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--muted);margin-bottom:8px}
+.progress{height:9px;background:#e9eef8;border-radius:99px;overflow:hidden}.progress>div{height:100%;width:0;background:linear-gradient(90deg,#2859d8,#5e9bff);border-radius:99px;transition:width .25s}
+.test-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.question-card{padding:clamp(18px,3vw,28px)}
+.q-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.q-number{font-weight:800;color:var(--blue);background:#edf3ff;border:1px solid #dce7ff;border-radius:10px;padding:7px 11px;font-size:13px}
+.q-mark{color:var(--muted);font-size:12px}
+.question{font-size:clamp(18px,2.2vw,23px);font-weight:750;line-height:1.65;color:#16264a;margin:0 0 20px;white-space:pre-wrap}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.option{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;padding:15px 16px;border:1.5px solid #e0e7f2;border-radius:15px;background:linear-gradient(145deg,#fff,#f9fbff);color:#263653;transition:.16s;min-height:60px}
+.option:hover:not(:disabled){border-color:#8aafff;background:#f3f7ff;transform:translateY(-1px)}
+.opt-label{flex:0 0 30px;height:30px;display:grid;place-items:center;border-radius:9px;background:#edf2fb;color:#29426f;font-weight:850;font-size:13px}
+.option-text{padding-top:2px;white-space:pre-wrap;overflow-wrap:anywhere}
+.option:disabled{cursor:default;opacity:1}
+.option.correct{border-color:#70c99a;background:var(--greenbg);color:#116b43}
+.option.correct .opt-label{background:#c9f0d9;color:#087343}
+.option.wrong{border-color:#ee9aa3;background:var(--redbg);color:#a52534}
+.option.wrong .opt-label{background:#ffd9dd;color:#a52534}
+.feedback{margin-top:15px;padding:14px 16px;border-radius:14px;font-size:14px;font-weight:700}
+.feedback.good{background:var(--greenbg);color:#116b43;border:1px solid #bde8ce}
+.feedback.bad{background:var(--redbg);color:#a52534;border:1px solid #f5c4c9}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:20px}
+.control-left,.control-right{display:flex;gap:9px;flex-wrap:wrap}
+.navbtn{border:1px solid #dbe4f2;background:#fff;color:#263b63;padding:10px 16px;border-radius:11px;font-weight:750}
+.navbtn.blue{background:var(--blue);color:white;border-color:var(--blue)}
+.navbtn.skip{color:#667085}
+.navbtn.end{color:#b42f40;border-color:#f0c6cb;background:#fff8f8}
+.navbtn:disabled{opacity:.45;cursor:not-allowed}
+.grid-panel{margin-top:16px;padding:18px}
+.grid-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.grid-head h3{font-size:15px;color:var(--navy);margin:0}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:11px;color:var(--muted)}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px}
+.q-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:7px}
+.q-jump{border:1px solid #e1e7f1;background:#f7f9fc;color:#4d5d78;border-radius:8px;min-height:34px;font-size:12px;font-weight:750}
+.q-jump.current{background:#2859d8;color:#fff;border-color:#2859d8;box-shadow:0 4px 10px #2859d83b}
+.q-jump.correct{background:#dcf6e7;color:#117449;border-color:#b6e6ca}
+.q-jump.wrong{background:#ffe2e5;color:#b42f40;border-color:#f2b8c0}
+.q-jump.skipped{background:#e8ebf0;color:#697386;border-color:#d5dae3}
+.q-jump.current.correct,.q-jump.current.wrong,.q-jump.current.skipped{outline:2px solid #2859d8;outline-offset:1px}
+.result-head{text-align:center;margin:5px 0 22px}
+.result-head h2{color:var(--navy);font-size:30px;margin:0 0 5px}.result-head p{color:var(--muted);margin:0}
+.result-top{display:grid;grid-template-columns:250px 1fr;gap:24px;align-items:center}
+.score-ring{width:210px;height:210px;border-radius:50%;margin:auto;background:conic-gradient(#2859d8 var(--score,0%),#e8edf6 0);display:grid;place-items:center;position:relative}
+.score-ring:before{content:"";position:absolute;inset:13px;background:white;border-radius:50%}
+.score-inner{position:relative;text-align:center}.score-inner strong{display:block;font-size:42px;color:var(--navy);line-height:1.1}.score-inner span{font-size:12px;color:var(--muted)}
+.result-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.result-stat{padding:13px;border-radius:14px;background:#f7f9fd;border:1px solid var(--line)}
+.result-stat span{display:block;color:var(--muted);font-size:11px}.result-stat strong{font-size:22px;color:var(--navy)}
+.statusline{margin-top:14px;padding:13px 16px;background:#edf3ff;border-radius:13px;color:#244b9c;font-weight:750}
+.chartbox{margin-top:22px;border:1px solid var(--line);border-radius:17px;padding:18px}
+.chartbox h3,.listbox h3{margin:0 0 14px;color:var(--navy);font-size:16px}
+.bar-row{display:grid;grid-template-columns:70px 1fr 42px;gap:10px;align-items:center;margin:11px 0;font-size:12px;color:var(--muted)}
+.bar{height:12px;background:#edf0f6;border-radius:99px;overflow:hidden}.bar div{height:100%;border-radius:99px}
+.listbox{margin-top:18px;border:1px solid var(--line);border-radius:17px;padding:18px}
+.review-item{padding:13px 0;border-top:1px solid var(--line);font-size:13px}
+.review-item:first-of-type{border-top:0}
+.review-item strong{color:var(--navy)}
+.review-item .badtext{color:#b42f40}.review-item .goodtext{color:#117449}
+.result-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px 0 5px}
+.modal-backdrop{position:fixed;inset:0;background:#09132bb8;display:grid;place-items:center;padding:18px;z-index:10}
+.modal{width:min(430px,100%);background:#fff;border-radius:22px;padding:25px;box-shadow:0 20px 70px #0004;text-align:center}
+.modal h3{margin:0 0 8px;color:var(--navy)}.modal p{margin:0 0 20px;color:var(--muted);font-size:14px}
+.modal-actions{display:flex;gap:10px;justify-content:center}
+.footer{text-align:center;color:#8590a5;font-size:11px;margin-top:22px}
+@media(max-width:760px){.app{padding:12px 10px 30px}.topbar{padding:14px 15px;border-radius:17px}.brand h1{font-size:13px}.pill{font-size:10px}.dashboard{grid-template-columns:repeat(3,1fr)}.options{grid-template-columns:1fr}.q-grid{grid-template-columns:repeat(8,minmax(0,1fr))}.result-top{grid-template-columns:1fr}.result-stats{grid-template-columns:repeat(2,1fr)}.score-ring{width:185px;height:185px}.controls{align-items:stretch}.control-left,.control-right{flex:1}.navbtn{flex:1;padding:10px 9px;font-size:13px}.control-left .navbtn{min-width:0}.grid-head{align-items:flex-start;flex-direction:column}.welcome{margin:16px auto}.info-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:370px){.q-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.brandmark{width:35px;height:35px}.brand{gap:8px}.stat strong{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><div class="brandmark">R</div><div><h1>RSCIT JANUARY 2027 – PRO MOCK TEST</h1><p>Question Bank Practice Series · Hindi Medium</p></div></div>
+    <div class="pill">301–427 · 127 Questions</div>
+  </header>
+
+  <section id="welcome" class="panel welcome">
+    <div class="eyebrow">✦ PRO LEVEL LIVE MOCK TEST</div>
+    <h2>अपनी तैयारी को परखें</h2>
+    <p class="subtitle">RSCIT Question Bank Practice Series</p>
+    <div class="info-grid">
+      <div class="info"><strong>127</strong><span>कुल प्रश्न</span></div>
+      <div class="info"><strong>301–427</strong><span>प्रश्न संख्या</span></div>
+      <div class="info"><strong>127</strong><span>कुल अंक · 1 अंक प्रति प्रश्न</span></div>
+      <div class="info"><strong>127 मिनट</strong><span>समय सीमा</span></div>
+    </div>
+    <button id="startBtn" class="primary">START TEST</button>
+    <p class="muted-note">टेस्ट की प्रगति इसी ब्राउज़र में सुरक्षित रहेगी। पेज रीफ्रेश करने पर आप वहीं से जारी रख सकेंगे।</p>
+    <div class="notice"><strong>PDF स्रोत नोट:</strong> प्रश्न 301 में PDF पर विकल्प-लेबल C, C, D, D छपे हैं। पीला Highlight पहला विकल्प (भारतीय रेलवे) है। प्रश्न 315 का विकल्प D PDF में अधूरा छपा है। इन दोनों को बिना अनुमान लगाए मूल उपलब्ध सामग्री के अनुसार रखा गया है।</div>
+  </section>
+
+  <section id="test" class="hidden">
+    <div class="dashboard">
+      <div class="stat"><span>Total Questions</span><strong id="sTotal">127</strong></div>
+      <div class="stat"><span>Attempted</span><strong id="sAttempted">0</strong></div>
+      <div class="stat"><span>Correct</span><strong id="sCorrect">0</strong></div>
+      <div class="stat"><span>Wrong</span><strong id="sWrong">0</strong></div>
+      <div class="stat"><span>Remaining</span><strong id="sRemaining">127</strong></div>
+      <div class="stat"><span>Time Left</span><strong id="sTime">127:00</strong></div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-head"><span>Live Test Progress</span><strong id="progressText">0 / 127 · 0%</strong></div>
+      <div class="progress"><div id="progressFill"></div></div>
+    </div>
+    <div class="panel question-card">
+      <div class="q-meta"><span id="qNumber" class="q-number">प्रश्न 301</span><span id="qMode" class="q-mark">प्रत्येक प्रश्न 1 अंक</span></div>
+      <h2 id="questionText" class="question"></h2>
+      <div id="questionNotice"></div>
+      <div id="options" class="options"></div>
+      <div id="feedback"></div>
+      <div class="controls">
+        <div class="control-left">
+          <button id="prevBtn" class="navbtn">← पिछला</button>
+          <button id="nextBtn" class="navbtn blue">अगला →</button>
+        </div>
+        <div class="control-right">
+          <button id="skipBtn" class="navbtn skip">छोड़ें</button>
+          <button id="endBtn" class="navbtn end">End Test</button>
+        </div>
+      </div>
+    </div>
+    <div class="panel grid-panel">
+      <div class="grid-head"><h3>Question Navigation · 301–427</h3>
+        <div class="legend">
+          <span><i style="background:#2859d8"></i>वर्तमान</span>
+          <span><i style="background:#15965b"></i>सही</span>
+          <span><i style="background:#d83d4d"></i>गलत</span>
+          <span><i style="background:#8792a6"></i>छोड़ा</span>
+        </div>
+      </div>
+      <div id="questionGrid" class="q-grid"></div>
+    </div>
+  </section>
+
+  <section id="result" class="panel hidden">
+    <div class="result-head"><div class="eyebrow">✦ TEST COMPLETED</div><h2>आपका परिणाम</h2><p>RSCIT JANUARY 2027 – PRO MOCK TEST</p></div>
+    <div class="result-top">
+      <div class="score-ring" id="scoreRing"><div class="score-inner"><strong id="scoreValue">0</strong><span>स्कोर / 127</span></div></div>
+      <div>
+        <div class="result-stats">
+          <div class="result-stat"><span>Total Questions</span><strong>127</strong></div>
+          <div class="result-stat"><span>Attempted</span><strong id="rAttempted">0</strong></div>
+          <div class="result-stat"><span>Correct Answers</span><strong id="rCorrect">0</strong></div>
+          <div class="result-stat"><span>Wrong Answers</span><strong id="rWrong">0</strong></div>
+          <div class="result-stat"><span>Unattempted</span><strong id="rUnattempted">0</strong></div>
+          <div class="result-stat"><span>Percentage</span><strong id="rPercent">0%</strong></div>
+          <div class="result-stat"><span>Accuracy</span><strong id="rAccuracy">0%</strong></div>
+          <div class="result-stat"><span>Time Taken</span><strong id="rTime">00:00</strong></div>
+          <div class="result-stat"><span>Skipped</span><strong id="rSkipped">0</strong></div>
+        </div>
+        <div id="performance" class="statusline">अपना परिणाम देखें</div>
+      </div>
+    </div>
+    <div class="chartbox"><h3>Correct vs Wrong Chart</h3>
+      <div class="bar-row"><span>सही</span><div class="bar"><div id="correctBar" style="width:0;background:#15965b"></div></div><strong id="correctCount">0</strong></div>
+      <div class="bar-row"><span>गलत</span><div class="bar"><div id="wrongBar" style="width:0;background:#d83d4d"></div></div><strong id="wrongCount">0</strong></div>
+      <div class="bar-row"><span>छोड़े</span><div class="bar"><div id="skipBar" style="width:0;background:#8792a6"></div></div><strong id="skipCount">0</strong></div>
+    </div>
+    <div class="listbox"><h3>गलत उत्तरों की सूची</h3><div id="wrongList"></div></div>
+    <div class="listbox"><h3>छोड़े गए / अनुत्तरित प्रश्न</h3><div id="skippedList"></div></div>
+    <div class="result-actions">
+      <button id="reviewBtn" class="secondary">Review Wrong Answers</button>
+      <button id="retryBtn" class="primary">Retry Wrong Questions</button>
+      <button id="restartBtn" class="secondary">Restart Test</button>
+    </div>
+  </section>
+  <div class="footer">RSCIT Question Bank January 2027 · Source questions 301–427 · Offline-ready single HTML</div>
+</div>
+
+<div id="confirmModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal"><h3 id="modalTitle">टेस्ट समाप्त करें?</h3><p id="modalText">क्या आप वाकई टेस्ट समाप्त करना चाहते हैं? इसके बाद उत्तर बदल नहीं पाएँगे।</p>
+    <div class="modal-actions"><button id="cancelEnd" class="secondary">वापस जाएँ</button><button id="confirmEnd" class="primary">हाँ, समाप्त करें</button></div>
+  </div>
+</div>
+
+<script>
+const QUESTIONS = [{"n":301,"q":"वेबसाइट https://www.irctc.co.in किससे संबंधित है?","opts":[{"src":"C","text":"भारतीय रेलवे"},{"src":"C","text":"ITR फाइलिंग"},{"src":"D","text":"पासपोर्ट सेवा"},{"src":"D","text":"आधार अपडेट"}],"correct":0},{"n":302,"q":"किसी वेबसाइट का मुख्य पृष्ठ क्या होता है? जो वेबसाइट के अन्य पृष्ठों तक पहुँचने का द्वार होता है।","opts":[{"src":"A","text":"सर्च इंजन"},{"src":"B","text":"होम पेज"},{"src":"C","text":"ब्राउज़र"},{"src":"D","text":"URL"}],"correct":1},{"n":303,"q":"कॉम्पैक्ट डिस्क रिकॉर्डेबल (सीडीआर) एक है:","opts":[{"src":"A","text":"राइट, इरेज़, री-राइट डिस्क"},{"src":"B","text":"सेमी-कंडक्टर डिस्क"},{"src":"C","text":"राइट वन्स रीड मेनी (WORM) डिस्क"},{"src":"D","text":"रीड ओनली डिस्क"}],"correct":2},{"n":304,"q":"ई-कॉमर्स में, उपभोक्ता से उपभोक्ता (C2C) किसका उदाहरण है?","opts":[{"src":"A","text":"www.Ebay.in"},{"src":"B","text":"www.amazon.in"},{"src":"C","text":"India.alibaba.com"},{"src":"D","text":"उपरोक्त में से कोई नहीं"}],"correct":0},{"n":305,"q":"कंप्यूटर से प्रिंट किए गए आउटपुट को अक्सर क्या कहा जाता है?","opts":[{"src":"A","text":"कॉपी"},{"src":"B","text":"सॉफ्ट कॉपी"},{"src":"C","text":"हार्ड कॉपी"},{"src":"D","text":"पेपर"}],"correct":2},{"n":306,"q":"कौन सा एप्लिकेशन सॉफ़्टवेयर आपको कुशल स्लाइड शो प्रस्तुति बनाने में सक्षम बनाता है?","opts":[{"src":"A","text":"एमएस एक्सेल"},{"src":"B","text":"एमएस वर्ड"},{"src":"C","text":"एमएस आउटलुक"},{"src":"D","text":"एमएस पॉवरपॉइंट"}],"correct":3},{"n":307,"q":"FTP का पूरा नाम क्या है?","opts":[{"src":"A","text":"फ़ाइल ट्रांसफर प्रोटोकॉल"},{"src":"B","text":"फ़ास्ट ट्रांसफर प्रोटोकॉल"},{"src":"C","text":"फ़ाइल ट्रैकिंग प्रोटोकॉल"},{"src":"D","text":"फ़ाइल स्थानांतरण प्रक्रिया"}],"correct":0},{"n":308,"q":"सहेजना एक प्रक्रिया है:","opts":[{"src":"A","text":"किसी दस्तावेज़ को मेमोरी से स्टोरेज माध्यम में कॉपी करना।"},{"src":"B","text":"दस्तावेज़ की वर्तमान स्थिति प्रिंट करना"},{"src":"C","text":"पूर्ण रूपांतरण"},{"src":"D","text":"ये सभी।"}],"correct":0},{"n":309,"q":"CPU और मेमोरी कहाँ स्थित होते हैं?","opts":[{"src":"A","text":"एक्सटेंशन बोर्ड"},{"src":"B","text":"स्टोरेज डिवाइस"},{"src":"C","text":"मदरबोर्ड"},{"src":"D","text":"आउटपुट डिवाइस"}],"correct":2},{"n":310,"q":"निम्नलिखित में से कौन सा डिजिटल भुगतान का माध्यम नहीं है?","opts":[{"src":"A","text":"RTGS"},{"src":"B","text":"IMPS"},{"src":"C","text":"NEFT"},{"src":"D","text":"MICR"}],"correct":3},{"n":311,"q":"निम्नलिखित में से कौन सा इंटरनेट कनेक्शन का प्रकार है?","opts":[{"src":"A","text":"डायल अप"},{"src":"B","text":"डीएसएल"},{"src":"C","text":"वाई-फाई"},{"src":"D","text":"ये सभी"}],"correct":3},{"n":312,"q":"1 GB किसके बराबर है?","opts":[{"src":"A","text":"2³⁰ बिट्स"},{"src":"B","text":"2³⁰ बाइट्स"},{"src":"C","text":"2²⁰ बिट्स"},{"src":"D","text":"2²⁰ बाइट्स"}],"correct":1},{"n":313,"q":"एक्सेल वर्कशीट को प्रिंट करने के लिए तथा यह सुनिश्चित करने के लिए कि हेडर सूचना वाली विशिष्ट पंक्ति प्रत्येक मुद्रित पृष्ठ के शीर्ष पर दोहराई जाए, कौन सा विकल्प कॉन्फ़िगर किया जाना चाहिए?","opts":[{"src":"A","text":"प्रिंट एरिया सेट करें"},{"src":"B","text":"प्रिंट टाइटल्स"},{"src":"C","text":"पेज ब्रेक प्रीव्यू"},{"src":"D","text":"एक पृष्ठ पर फिट शीट"}],"correct":1},{"n":314,"q":"सुश्री गीता एक ऐसे रेस्टोरेंट में खाना खा रही हैं जो डिजिटल भुगतान स्वीकार करता है। वह बिल का भुगतान करने के लिए अपने यूपीआई ऐप का इस्तेमाल करती हैं। लेन-देन करने के लिए, वह काउंटर पर लगे एक द्वि-आयामी काले और सफेद बारकोड को स्कैन करती हैं। यूपीआई भुगतान आरंभ करने के लिए सुश्री गीता किस विशिष्ट घटक को स्कैन कर रही हैं?","opts":[{"src":"A","text":"एनएफसी (नियर फील्ड कम्युनिकेशन) सेंसर"},{"src":"B","text":"ओटीपी (वन टाइम पासवर्ड)"},{"src":"C","text":"वीपीए (वर्चुअल भुगतान पता)"},{"src":"D","text":"क्यूआर कोड (क्विक रिस्पॉन्स कोड)"}],"correct":3},{"n":315,"q":"आप कैसे सत्यापित कर सकते हैं कि कोई वेबसाइट डेटा संचारित करने के लिए सुरक्षित कनेक्शन का उपयोग कर रही है?","opts":[{"src":"A","text":"ब्राउज़र विंडो में पैडलॉक या वेब पते की शुरुआत में 'https://' देखें।"},{"src":"B","text":"वेबसाइट के पते पर ध्यान न दें और उसकी सामग्री पर ध्यान केंद्रित करें।"},{"src":"C","text":"वेबसाइट की सुरक्षा का परीक्षण करने के लिए व्यक्तिगत जानकारी दर्ज करें।"},{"src":"D","text":"सुरक्षा उपायों के बारे में जानने के लिए वेबसाइट"}],"correct":0},{"n":316,"q":"आप अपने फोन, टैबलेट या अन्य डिवाइस को चार्जिंग पैड पर रखकर, बिना उसे फिजिकली प्लग इन किए, वायरलेस तरीके से चार्ज कर सकते हैं","opts":[{"src":"A","text":"मेगा चार्जिंग"},{"src":"B","text":"इंडक्टिव चार्जिंग"},{"src":"C","text":"बीटा चार्जिंग"},{"src":"D","text":"गीगा चार्जिंग"}],"correct":1},{"n":317,"q":"कौन सा प्रिंटर स्याही की छोटी-छोटी बूंदों को तेज गति से कागज की सतह पर छिड़ककर डेटा या चित्र प्रिंट करता है?","opts":[{"src":"A","text":"इंकजेट प्रिंटर"},{"src":"B","text":"डॉट मैट्रिक्स प्रिंटर"},{"src":"C","text":"लेजर प्रिंटर"},{"src":"D","text":"ड्रम प्रिंटर"}],"correct":0},{"n":318,"q":"किसी दस्तावेज़ से एक वाक्य हटाने के लिए आप किसका उपयोग करेंगे?","opts":[{"src":"A","text":"हाईलाइट करके कॉपी करना"},{"src":"B","text":"कट और पेस्ट करना"},{"src":"C","text":"कॉपी और पेस्ट करना"},{"src":"D","text":"हाईलाइट करके डिलीट करना"}],"correct":3},{"n":319,"q":"SUM(B1:B10) किसका उदाहरण है?","opts":[{"src":"A","text":"फंक्शन"},{"src":"B","text":"सेल एड्रेस"},{"src":"C","text":"फ़ॉर्मूला"},{"src":"D","text":"इनमें से कोई नहीं"}],"correct":2},{"n":320,"q":"ई-मित्र पोर्टल के माध्यम से निम्नलिखित में से कौन सी सेवाएं प्राप्त की जा सकती हैं?","opts":[{"src":"A","text":"बिल भुगतान"},{"src":"B","text":"प्रमाणपत्रों के लिए आवेदन"},{"src":"C","text":"शिकायतें दर्ज करना"},{"src":"D","text":"ये सभी"}],"correct":3},{"n":321,"q":"निम्नलिखित में से एक आईपी पते की पहचान करें","opts":[{"src":"A","text":"300.215.317.3"},{"src":"B","text":"300.215@417.5"},{"src":"C","text":"202.50.20.148"},{"src":"D","text":"202-50-20-148"}],"correct":2},{"n":322,"q":"स्क्रीन का रिज़ॉल्यूशन कैसे दिखाया जाता है?","opts":[{"src":"A","text":"डॉट्स"},{"src":"B","text":"पिक्सेल प्रति इंच"},{"src":"C","text":"रंग"},{"src":"D","text":"डॉट प्रति इंच"}],"correct":1},{"n":323,"q":"कंप्यूटर बूट होने के दौरान, BIOS को मेमोरी में किसके द्वारा लोड किया जाता है?","opts":[{"src":"A","text":"RAM"},{"src":"B","text":"ROM"},{"src":"C","text":"CD-ROM"},{"src":"D","text":"TCP"}],"correct":1},{"n":324,"q":"निम्नलिखित में से कौन सा वेब ब्राउज़र गूगल द्वारा विकसित किया गया है?","opts":[{"src":"A","text":"सफारी"},{"src":"B","text":"फ़ायरफ़ॉक्स"},{"src":"C","text":"एज"},{"src":"D","text":"क्रोम"}],"correct":3},{"n":325,"q":"डीवीडी का पूरा नाम क्या है?","opts":[{"src":"A","text":"डिजिटल वर्सेटाइल डिस्क"},{"src":"B","text":"डिजिटल वीडियो डिस्क"},{"src":"C","text":"डिजिटल वीडियो डेफिनेशन"},{"src":"D","text":"(A) और (B) दोनों"}],"correct":3},{"n":326,"q":"भारत में आधार कार्ड का प्राथमिक उद्देश्य क्या है?","opts":[{"src":"A","text":"ड्राइविंग लाइसेंस के रूप में सेवा करना"},{"src":"B","text":"मुफ्त स्वास्थ्य सेवाएँ प्रदान करना"},{"src":"C","text":"पहचान स्थापित करना तथा सरकारी लाभ और सेवाओं का लाभ उठाना"},{"src":"D","text":"शादी के लिए पंजीकरण करना"}],"correct":2},{"n":327,"q":"एलसीडी पैनल के प्रकार निम्नलिखित हैं?","opts":[{"src":"A","text":"फ्लैट और लेजर पैनल"},{"src":"B","text":"सामान्य और रूफ माउंटेड पैनल"},{"src":"C","text":"मेश मॉडल और कर्ल्ड पैनल"},{"src":"D","text":"इनमें से कोई नहीं"}],"correct":1},{"n":328,"q":"निम्नलिखित में से किस उपकरण का उपयोग कंप्यूटर को फोन लाइन के माध्यम से इंटरनेट से जोड़ने के लिए किया जाता है?","opts":[{"src":"A","text":"मॉडेम"},{"src":"B","text":"राउटर"},{"src":"C","text":"स्विच"},{"src":"D","text":"फ़ायरवॉल"}],"correct":0},{"n":329,"q":"इंटरनेट पर मनुष्यों और मशीनों के बीच अंतर करने के लिए उपयोग की जाने वाली चैलेंज रिस्पॉन्स ऑथेंटिकेशन को क्या कहा जाता है?","opts":[{"src":"A","text":"OTP"},{"src":"B","text":"कैप्चा"},{"src":"C","text":"QR कोड"},{"src":"D","text":"पासवर्ड"}],"correct":1},{"n":330,"q":"जनरेटिव एआई के उदाहरण हैं?","opts":[{"src":"A","text":"चैटजीपीटी"},{"src":"B","text":"एमएस कोपायलट"},{"src":"C","text":"गूगल जेमिनी"},{"src":"D","text":"ये सभी"}],"correct":3},{"n":331,"q":"विंडोज 10 में बिल्ट-इन रीयल-टाइम एंटीवायरस है, इसका नाम क्या है:","opts":[{"src":"A","text":"कोर्टाना"},{"src":"B","text":"विंडोज डिफेंडर"},{"src":"C","text":"माइक्रोसॉफ्ट एज"},{"src":"D","text":"मीडिया प्लेयर"}],"correct":1},{"n":332,"q":"इनबॉक्स से हटाए गए मेल में पाए जा सकते हैं।","opts":[{"src":"A","text":"ट्रेश"},{"src":"B","text":"स्पाम"},{"src":"C","text":"प्रोमोशन"},{"src":"D","text":"ऑल मेल"}],"correct":0},{"n":333,"q":"डेटा संचार को नियंत्रित करने वाले नियमों का समूह क्या है?","opts":[{"src":"A","text":"फोरम"},{"src":"B","text":"प्रोटोकॉल"},{"src":"C","text":"मानक"},{"src":"D","text":"इनमें से कोई नहीं"}],"correct":1},{"n":334,"q":"ट्रेनों के आगमन और प्रस्थान के बारे में जानकारी प्राप्त करने के लिए एक वेब पोर्टल है?","opts":[{"src":"A","text":"rajasthan.gov.in"},{"src":"B","text":"trains.gov.in"},{"src":"C","text":"rpsc.gov.in"},{"src":"D","text":"indianrail.gov.in"}],"correct":3},{"n":335,"q":"एक वेबसाइट का एक संग्रह है।","opts":[{"src":"A","text":"वेब पेज"},{"src":"B","text":"प्रोग्राम"},{"src":"C","text":"ग्राफिक्स"},{"src":"D","text":"डेटा"}],"correct":0},{"n":336,"q":"DPI का पूरा नाम क्या है?","opts":[{"src":"A","text":"डॉट्स प्रति इंच"},{"src":"B","text":"डेटा प्रति इंडेक्स"},{"src":"C","text":"डेंसिटी पृष्ठ इंच"},{"src":"D","text":"डेटा पिक्सेल इंच"}],"correct":0},{"n":337,"q":"कीबोर्ड के ऊपरी बार पर स्थित F1, F2, F3 आदि कुंजियों को क्या कहा जाता है?","opts":[{"src":"A","text":"फ़ॉर्मूला कुंजियाँ"},{"src":"B","text":"तथ्य कुंजियाँ"},{"src":"C","text":"फंक्शन कुंजियाँ"},{"src":"D","text":"विशेष कुंजियाँ"}],"correct":2},{"n":338,"q":"निम्नलिखित में से किस एक्सटेंशन का उपयोग कंप्यूटर पर छवियों को सहेजने के लिए किया जाता है?","opts":[{"src":"A","text":"cmd"},{"src":"B","text":".exe"},{"src":"C","text":".pdf"},{"src":"D","text":".jpeg"}],"correct":3},{"n":339,"q":"कॉलम A में दिए गए ई-कॉमर्स मॉडलों का कॉलम B में दिए गए उनके उदाहरणों/विवरणों से मिलान करें – कॉलम A कॉलम B (I) बी2सी (बिज़नेस-टू- कंज्यूमर) (P) उपभोक्ता अपने उत्पादों को सीधे अन्य उपभोक्ताओं को बेचते हैं, जैसे कि eBay पर। (II) बी2बी (बिज़नेस-टू- बिज़नेस) (Q) कंपनियां अपने उत्पादों और सेवाओं को सीधे अन्य कंपनियों को बेचती हैं, जैसे कि अलीबाबा पर। (III) सी2सी (उपभोक्ता- से-उपभोक्ता) (R) कंपनियां अपने उत्पादों को सीधे अंतिम उपयोगकर्ताओं को बेचती हैं, जैसे कि अमेज़न या फ्लिपकार्ट पर।","opts":[{"src":"A","text":"I-P, II-Q, III-R"},{"src":"B","text":"I-R, II-Q, III-P"},{"src":"C","text":"I-Q, II-R, III-P"},{"src":"D","text":"I-R, II-P, III-Q"}],"correct":1},{"n":340,"q":"एक हार्ड डिस्क को ट्रैक में विभाजित किया जाता, जो आगे किसमें उप-विभाजित होते हैं?","opts":[{"src":"A","text":"हेड"},{"src":"B","text":"वेक्टर"},{"src":"C","text":"सेक्टर"},{"src":"D","text":"क्लाउड"}],"correct":2},{"n":341,"q":"एलएलएम का पूरा नाम क्या है?","opts":[{"src":"A","text":"लार्ज लैंग्वेज मॉडल"},{"src":"B","text":"लार्ज लाइकिंग मॉडल"},{"src":"C","text":"लेस लैंग्वेज मॉडल"},{"src":"D","text":"इनमें से कोई नहीं"}],"correct":0},{"n":342,"q":"माइक्रोसॉफ्ट पॉवरपॉइंट 2019 प्रस्तुति के लिए डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?","opts":[{"src":"A","text":".pptx"},{"src":"B","text":".xslx"},{"src":"C","text":".docx"},{"src":"D","text":".pdf"}],"correct":0},{"n":343,"q":"भारत में PAN कार्ड का मुख्य उद्देश्य क्या है?","opts":[{"src":"A","text":"निवास के प्रमाण के रूप में सेवा करना"},{"src":"B","text":"सरकारी स्वास्थ्य लाभों का लाभ उठाने के लिए"},{"src":"C","text":"LUCY टैक्स के उद्देश्यों के लिए आय और वित्तीय लेन-देन का परिवर्तन करना"},{"src":"D","text":"पासपोर्ट के लिए आवेदन करना"}],"correct":2},{"n":344,"q":"वेब ब्राउज करने के लिए किस प्रकार के सॉफ्टवेयर का उपयोग कर सकते हैं?","opts":[{"src":"A","text":"वर्ड प्रोसेसर"},{"src":"B","text":"स्प्रेडशीट"},{"src":"C","text":"वेब ब्राउजर"},{"src":"D","text":"प्रेजेंटेशन सॉफ्टवेयर"}],"correct":2},{"n":345,"q":"दस्तावेज़ प्रसंस्करण और कंप्यूटर दृष्टि के क्षेत्र में OCR का क्या अर्थ है?","opts":[{"src":"A","text":"ऑप्टिकल कैरेक्टर रिकग्निशन"},{"src":"B","text":"ऑनलाइन संवाद संकलन"},{"src":"C","text":"ओवरलैपिंग कैरेक्टर रेंडरिंग"},{"src":"D","text":"ऑब्जेक्ट क्लासिफिकेशन और रिकग्निशन"}],"correct":0},{"n":346,"q":"'HTTP' का वेब पतों के सन्दर्भ में क्या अर्थ होता है?","opts":[{"src":"A","text":"हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल"},{"src":"B","text":"हाई-टेक ट्रांसमिशन प्रोटोकॉल"},{"src":"C","text":"हाइपरलिंक टेक्स्ट टूल"},{"src":"D","text":"ह्यूमन टेस्टेड टेक्नोलॉजी प्रोटोकॉल"}],"correct":0},{"n":347,"q":"एक सर्च इंजन द्वारा सूचनाओं को खोजने के लिए किसका उपयोग किया जाता है?","opts":[{"src":"A","text":"वेब क्राउलिंग/वेब स्पाइडर"},{"src":"B","text":"इनडेक्सिंग"},{"src":"C","text":"सचिंग"},{"src":"D","text":"ये सभी"}],"correct":3},{"n":348,"q":"कौनसा साइबर खतरा नहीं है?","opts":[{"src":"A","text":"Malware"},{"src":"B","text":"Session Hijacking"},{"src":"C","text":"Malvertising"},{"src":"D","text":"ये सभी साइबर खतरे हैं"}],"correct":3},{"n":349,"q":"एक वेबसाइट पर सिक्योर सील का क्या मुख्य अर्थ होता है?","opts":[{"src":"A","text":"वेबसाइट एक आकर्षक डिजाइन है"},{"src":"B","text":"वेबसाइट को सभी सुरक्षा समस्याओं से मुक्त किया जाता है"},{"src":"C","text":"वेबसाइट डेटा प्रेषण को सुरक्षित करने के लिए एन्क्रिप्शन का उपयोग करता है"},{"src":"D","text":"वेबसाइट का प्रमुख ध्यान उत्पादों की बिक्री पर"}],"correct":2},{"n":350,"q":"माइक्रोसॉफ्ट आउटलुक में नए ईमेल बनाने के लिए शॉर्टकट कुंजी क्या है?","opts":[{"src":"A","text":"Ctrl+N"},{"src":"B","text":"Ctrl+E"},{"src":"C","text":"Ctrl+M"},{"src":"D","text":"Ctrl+Shift+M"}],"correct":3},{"n":351,"q":"किस प्रकार का प्रिंटर उच्च गुणवत्ता वाली छवियां बनाने के लिए प्रकाश- संवेदनशील-लेपित ड्रम और टोनर पाउडर का उपयोग करता है, जिसे गर्मी द्वारा कागज से जोड़ा जाता है?","opts":[{"src":"A","text":"डॉट मैटिक्स प्रिंटर"},{"src":"B","text":"थर्मल प्रिंटर"},{"src":"C","text":"इंकजेट प्रिंटर"},{"src":"D","text":"लेजर प्रिंटर"}],"correct":3},{"n":352,"q":"विंडोज़ में टास्क मैनेजर खोलने की शॉर्टकट कुंजी क्या है?","opts":[{"src":"A","text":"Ctrl+Alt+Del"},{"src":"B","text":"Ctrl+Shift+Esc"},{"src":"C","text":"Alt+F4"},{"src":"D","text":"Ctrl+Tab"}],"correct":0},{"n":353,"q":"साइबर सुरक्षा में फिशिंग हमलों का प्रमुख लक्ष्य क्या है?","opts":[{"src":"A","text":"कंप्यूटर नेटवर्क्स की अनधिकृत पहुँच प्राप्त करना"},{"src":"B","text":"उपयोगकर्ता उपकरणों पर एंटीवायरस सॉफ्टवेयर स्थापित करना"},{"src":"C","text":"ऑनलाइन सुरक्षा के बारे में जागरूकता फैलाना"},{"src":"D","text":"व्यक्तियों को संवेदनशील जानकारी उजागर करने में मिलावट करना"}],"correct":0},{"n":354,"q":"ई - कॉमर्स वेबसाइट का कौनसा उदाहरण है?","opts":[{"src":"A","text":"द्विटर / X"},{"src":"B","text":"फेसबुक"},{"src":"C","text":"अमेज़न"},{"src":"D","text":"ये सभी"}],"correct":2},{"n":355,"q":"एक वेब ब्राउज़र का मुख्य उद्देश्य क्या है?","opts":[{"src":"A","text":"ईमेल भेजना"},{"src":"B","text":"ऑनलाइन खेल खेलना"},{"src":"C","text":"इंटरनेट पर वेबसाइट ब्राउज़ करना"},{"src":"D","text":"दस्तावेज़ बनाना"}],"correct":2},{"n":356,"q":"राजस्थान में प्रमुख ई-गवर्नेस पहले कौन सी हैं?","opts":[{"src":"A","text":"राज मेघ"},{"src":"B","text":"राज नेट"},{"src":"C","text":"राज सेवा द्वार"},{"src":"D","text":"ये सभी"}],"correct":3},{"n":357,"q":"हॉटस्पॉट इंटरनेट कनेक्टिविटी के लिए किस कनेक्टिविटी की आवश्यकता है?","opts":[{"src":"A","text":"वाई-फाई"},{"src":"B","text":"इंडक्शन"},{"src":"C","text":"इन्फ्रारेड"},{"src":"D","text":"ये सभी"}],"correct":0},{"n":358,"q":"कम्प्यूटर को ऑन करने की प्रक्रिया क्या कहलाती है?","opts":[{"src":"A","text":"स्टार्टिंग"},{"src":"B","text":"हाइबरनेटिंग"},{"src":"C","text":"रनिंग ऑन"},{"src":"D","text":"बूटिंग"}],"correct":3},{"n":359,"q":"ओटीपी का पूर्ण रूप","opts":[{"src":"A","text":"ओनली टाइम पीरियड"},{"src":"B","text":"वन टाइम पीरियड"},{"src":"C","text":"वन टाइम पासवर्ड"},{"src":"D","text":"ओनली टाइम पासवर्ड"}],"correct":2},{"n":360,"q":"निम्नलिखित में से कौनसा ई-गवर्नेस सेवाओं के रूप में माना जाता सकता है?","opts":[{"src":"A","text":"ड्राइविंग लाइसेंस"},{"src":"B","text":"सब्जियां खरीदना"},{"src":"C","text":"कार चलाना"},{"src":"D","text":"टी-शर्ट प्रिंट करना"}],"correct":0},{"n":361,"q":"SSO का फुल फॉर्म क्या है?","opts":[{"src":"A","text":"सोशल सिक्योरिटी ऑफिसर"},{"src":"B","text":"सिंगल सायन ऑन"},{"src":"C","text":"सोर्स सेलेक्शन ऑफिसर"},{"src":"D","text":"सपोर्ट सर्विस ऑर्गेनाइजेशन"}],"correct":1},{"n":362,"q":"डी. एन. एस. (DNS) सेवा को संबंधित में अनुवाद करती है।","opts":[{"src":"A","text":"आईपी पता, डोमेन नाम"},{"src":"B","text":"डोमेन नाम, आईपी पता"},{"src":"C","text":"क्लाइंट, सर्वर"},{"src":"D","text":"फोल्डर, फ़ाइल"}],"correct":0},{"n":363,"q":"Microsoft Excel में, 'Save As' संवाद बॉक्स खोलने के लिए कौनसी शॉर्टकट कुंजी है?","opts":[{"src":"A","text":"Ctrl+Shift+S"},{"src":"B","text":"Ctrl+Alt+S"},{"src":"C","text":"Ctrl+S"},{"src":"D","text":"Ctrl+O"}],"correct":0},{"n":364,"q":"Microsoft Word 2019 दस्तावेज के लिए डिफॉल्ट फाइल एक्सटेंशन क्या है?","opts":[{"src":"A","text":".docx"},{"src":"B","text":".txt"},{"src":"C","text":".doc"},{"src":"D","text":".word"}],"correct":0},{"n":365,"q":"कंप्यूटर सुरक्षा के संदर्भ में DNS पॉइजनिंग का क्या उद्देश्य है?","opts":[{"src":"A","text":"हार्ड ड्राइव पर डेटा को जानबूझकर करना"},{"src":"B","text":"डोमेन नेम सिस्टम (DNS) में गलत जानकारी डालना"},{"src":"C","text":"नेटवर्क ट्रैफ़िक को गोपनीयता के लिए एन्क्रिप्ट करना"},{"src":"D","text":"इंटरनेट कनेक्शन की गति में सुधार करना"}],"correct":1},{"n":366,"q":"निम्नलिखित में से कौनसी एक सामान्य फिशिंग तकनीक है जिसका उपयोग विश्वसनीय एंटिटी को अनुकरण करने के लिए किया जाता है?","opts":[{"src":"A","text":"स्पूफिंग"},{"src":"B","text":"एन्क्रिप्शन"},{"src":"C","text":"फायरवॉल"},{"src":"D","text":"डेटा मास्किंग"}],"correct":0},{"n":367,"q":"MOOC पोर्टल का प्रमुख उदाहरण क्या है?","opts":[{"src":"A","text":"EdX"},{"src":"B","text":"Udacity"},{"src":"C","text":"Coursera"},{"src":"D","text":"ये सभी"}],"correct":3},{"n":368,"q":"निम्नलिखित में से कौन ऑपरेटिंग सिस्टम का वैध उदाहरण नहीं है?","opts":[{"src":"A","text":"लिनक्स"},{"src":"B","text":"गूगल क्रोम"},{"src":"C","text":"एमएस-डॉस"},{"src":"D","text":"गूगल एंड्रॉइड"}],"correct":1},{"n":369,"q":"ई-मित्र पोर्टल के माध्यम से निम्नलिखित में से कौनसे दस्तावेज के लिए आवेदन किया जा सकता है?","opts":[{"src":"A","text":"आधार कार्ड"},{"src":"B","text":"मतदाता पहचान पत्र"},{"src":"C","text":"ड्राइविंग लाइसेंस"},{"src":"D","text":"ये सभी"}],"correct":3},{"n":370,"q":"की-बोर्ड पर फंक्शन कुंजियों की कुल संख्या है ?","opts":[{"src":"A","text":"11"},{"src":"B","text":"12"},{"src":"C","text":"13"},{"src":"D","text":"14"}],"correct":1},{"n":371,"q":"OCR प्रौद्योगिकी का मुख्य उद्देश्य क्या है?","opts":[{"src":"A","text":"मुद्रित या हस्तलिखित पाठ को मशीन- पठनीय पाठ में बदलना"},{"src":"B","text":"बेहतर दृष्टिगुणता के लिए छवि निर्देश बढ़ाना"},{"src":"C","text":"सुरक्षित दस्तावेज़ को एन्क्रिप्ट करना"},{"src":"D","text":"छवि फाइलों को संग्रह की दक्षता के लिए संक्षेपित करना"}],"correct":0},{"n":372,"q":"Microsoft Excel में, सक्रिय सेल के पूरे स्तम्भ को चयन करने के लिए कौनसी शॉर्टकट कुंजी है?","opts":[{"src":"A","text":"Ctrl+Spacebar"},{"src":"B","text":"Ctrl+Shift+C"},{"src":"C","text":"Shift+Spacebar"},{"src":"D","text":"Ctrl+Shift+L"}],"correct":0},{"n":373,"q":"....... चार्ट एक कॉलम चार्ट के समान है, केवल अंतर यह है कि डाटा को प्रदर्शित करने के लिए क्षैतिज रेखाओं के बजाय ऊर्ध्वाधर रेखाओं का उपयोग किया जाता है।","opts":[{"src":"A","text":"बार"},{"src":"B","text":"XY स्कैटर"},{"src":"C","text":"पाई"},{"src":"D","text":"डोनट"}],"correct":0},{"n":374,"q":"इंटरनेट पर कंप्यूटर की पहचान किसके द्वारा की जाती है?","opts":[{"src":"A","text":"ई-मेल पता"},{"src":"B","text":"स्ट्रीट पता"},{"src":"C","text":"आईपी पता"},{"src":"D","text":"डिस्पैच नंबर"}],"correct":2},{"n":375,"q":"आधार कार्ड नंबर में कितने अंक होते हैं?","opts":[{"src":"A","text":"8"},{"src":"B","text":"12"},{"src":"C","text":"10"},{"src":"D","text":"16"}],"correct":1},{"n":376,"q":"निम्नलिखित में से कौनसा इनपुट डिवाइस का उदाहरण है?","opts":[{"src":"A","text":"स्कैनर"},{"src":"B","text":"स्पीकर"},{"src":"C","text":"प्रिंटर"},{"src":"D","text":"प्रोजेक्टर"}],"correct":0},{"n":377,"q":"वायरस, ट्रोजन हॉर्स और वॉर्म्स हैं?","opts":[{"src":"A","text":"कंप्यूटर सिस्टम को नुकसान पहुंचाने में सक्षम"},{"src":"B","text":"कंप्यूटर पर प्रभावित होने पर पता लगाने में असमर्थ"},{"src":"C","text":"उपयोगकर्ता के अनुकूल अनुप्रयोग"},{"src":"D","text":"कंप्यूटर पर मौजूद हानिरहित अनुप्रयोग"}],"correct":0},{"n":378,"q":"निम्नलिखित में से किस कंप्यूटर सिस्टम के घटक की 'संसाधन प्रबंधन' की भूमिका होती है?","opts":[{"src":"A","text":"इनपुट उपकरण"},{"src":"B","text":"ऑपरेटिंग सिस्टम"},{"src":"C","text":"एप्लीकेशन प्रोग्राम"},{"src":"D","text":"स्टोरेज उपकरण"}],"correct":1},{"n":379,"q":"किसी फाइल फोल्डर को कॉपी और पेस्ट करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?","opts":[{"src":"A","text":"Ctrl+X और Ctrl+V"},{"src":"B","text":"Ctrl+A और Ctrl+V"},{"src":"C","text":"Ctrl+Z और Ctrl+V"},{"src":"D","text":"Ctrl+C और Ctrl+V"}],"correct":3},{"n":380,"q":"क्लाउड स्टोरेज के वैध उदाहरण कौनसे हैं?","opts":[{"src":"A","text":"गूगल ड्राइव, माइक्रोसॉफ्ट वन ड्राइव, ड्रॉप बॉक्स"},{"src":"B","text":"एमएस-वर्ड, एमएस-एक्सेल, एमएस- पावरप्वाइंट"},{"src":"C","text":"गूगल, याहू, बिंग"},{"src":"D","text":"क्रोम, ओपेरा, फायरफॉक्स"}],"correct":0},{"n":381,"q":"राजस्थान सरकार द्वारा शुरू की गई ई-कॉमर्स वेबसाइट का एक उदाहरण है।","opts":[{"src":"A","text":"Amazon.in"},{"src":"B","text":"Facebook"},{"src":"C","text":"Raj e-Vault"},{"src":"D","text":"E-market"}],"correct":3},{"n":382,"q":"एम.एस.वर्ड में किस टूल का उपयोग परिचित और दोहराए गए विकल्प को रखने के लिए किया जाता है?","opts":[{"src":"A","text":"टाइटल बार"},{"src":"B","text":"टास्क बार"},{"src":"C","text":"स्क्रॉल बार"},{"src":"D","text":"क्विक एक्सेस टूलबार"}],"correct":3},{"n":383,"q":"........ में अस्थिर चिप्स होते हैं जो अस्थायी रूप से डेटा या निर्देशों को संग्रहीत करते हैं?","opts":[{"src":"A","text":"सी.पी.यू."},{"src":"B","text":"रैम"},{"src":"C","text":"रोम"},{"src":"D","text":"आर.एम.ए."}],"correct":1},{"n":384,"q":"ई-मेल अटैचमेंट क्या है?","opts":[{"src":"A","text":"प्राप्तकर्ता द्वारा भेजी गई रसीद।"},{"src":"B","text":"एक ई-मेल के साथ भेजा गया दूसरे प्रोग्राम द्वारा निर्मित अलग दस्तावेज़ ।"},{"src":"C","text":"एक दुर्भावनापूर्ण परजीवी जो आपके संदेश को नष्ट कर देता है।"},{"src":"D","text":"सी.सी. या बी.सी. सी. प्राप्तकर्ताओं की सूची।"}],"correct":1},{"n":385,"q":"विंडोज 11 में, स्टार्ट मेनू मुख्य रूप से इस पर रखा गया है?","opts":[{"src":"A","text":"डेस्कटॉप में ऊपरी-बाएँ कोने में"},{"src":"B","text":"टास्कबार के निचले-दाएँ कोने में"},{"src":"C","text":"टास्कबार के केंद्र में"},{"src":"D","text":"डेस्कटॉप के ऊपर-दाहिने कोने में"}],"correct":2},{"n":386,"q":"इनमें से कौनसा वेब ब्राउज़र है?","opts":[{"src":"A","text":"विंडोज़"},{"src":"B","text":"एमएस वर्ड"},{"src":"C","text":"क्रोम"},{"src":"D","text":"पेंट"}],"correct":2},{"n":387,"q":"निम्नलिखित में से कौन सा एमएस- वर्ड में टेक्स्ट फॉर्मेटिंग विकल्प नहीं है?","opts":[{"src":"A","text":"बोल्ड"},{"src":"B","text":"कॉपी"},{"src":"C","text":"इटैलिक"},{"src":"D","text":"अंडरलाइन"}],"correct":1},{"n":388,"q":"कौन-सा उपकरण इनपुट डिवाइस (भौतिक दबाव को विद्युत संकेत में परिवर्तित करके) और आउटपुट डिवाइस (डिजिटल डेटा को वापस छवि में परिवर्तित करके) दोनों रूपों में काम कर सकता है?","opts":[{"src":"A","text":"मॉडेम"},{"src":"B","text":"फैक्स मशीन"},{"src":"C","text":"एमएफडी (मल्टीफ़ंक्शन डिवाइस)"},{"src":"D","text":"टच स्क्रीन डिस्प्ले"}],"correct":1},{"n":389,"q":"एरिथमैटिक लॉजिक यूनिट के संबंध में कथनों पर विचार करें: i) यह अंकगणितीय संक्रियाएँ करता है। ii) यह डेटा संग्रहित करता है। iii) यह तुलना करता है। iv) इनपुट डिवाइस के साथ संचार करता है। निम्नलिखित में से सही विकल्प का चयन करें:","opts":[{"src":"A","text":"केवल i"},{"src":"B","text":"केवल ii"},{"src":"C","text":"केवल i और ii"},{"src":"D","text":"केवल i और iii"}],"correct":3},{"n":390,"q":"आप एक पुराने डेस्कटॉप कंप्यूटर का इस्तेमाल कर रहे हैं और देखते हैं कि उसकी स्क्रीन काफ़ी बड़ी है और चित्र बनाने के लिए इलेक्ट्रॉन किरणों का इस्तेमाल करती है। आप किस तरह की मॉनिटर इस्तेमाल कर रहे हैं?","opts":[{"src":"A","text":"फ्लैट पैनल मॉनिटर"},{"src":"B","text":"सीआरटी मॉनिटर"},{"src":"C","text":"एलसीडी मॉनिटर"},{"src":"D","text":"एलईडी मॉनिटर"}],"correct":1},{"n":391,"q":"एमएस एक्सेल फंक्शन = LEN(\"56- 45\") का आउटपुट क्या है?","opts":[{"src":"A","text":"5"},{"src":"B","text":"6"},{"src":"C","text":"11"},{"src":"D","text":"10"}],"correct":0},{"n":392,"q":"एमएस वर्ड एलिमेंट/शैली का उसके विवरण से मिलान करें। कॉलम I (एमएस वर्ड एलिमेंट) कॉलम II (विवरण) I) हेडर P) संरचना जो बाएँ और दाएँ दोनों मार्जिन को बराबर बनाती है। II) फूटर Q) वह पाठ जो छोटा और आधार रेखा से नीचे दिखाई देता है। III) ओरिएंटेशन R) प्रत्येक मुद्रित पृष्ठ के शीर्ष पर पाठ/ग्राफिक्स दोहराया गया। IV) सबस्क्रिप्ट S) पृष्ठ अभिविन्यास जहाँ ऊँचाई चौड़ाई से अधिक है। निम्नलिखित में से सही मिलान चुनेंः","opts":[{"src":"A","text":"I-R, II-S, III-P, IV-Q"},{"src":"B","text":"I-S, II-R, III-Q, IV-P"},{"src":"C","text":"I-R, II-Q, III-S, IV-P"},{"src":"D","text":"I-S, II-P, III-R, IV-Q"}],"correct":2},{"n":393,"q":"एक उपकरण जो न केवल सर्ज सुरक्षा प्रदान करता है, बल्कि बिजली कटौती के दौरान कंप्यूटर को बैटरी बैकअप पावर भी प्रदान करता है, वह है:","opts":[{"src":"A","text":"बैटरी स्ट्रिप"},{"src":"B","text":"यूपीएस"},{"src":"C","text":"सर्ज स्ट्रिप"},{"src":"D","text":"यूएसबी"}],"correct":1},{"n":394,"q":"माइक्रोसॉफ्ट एक्सेल वर्कबुक की सबसे छोटी इकाई क्या है, जो एक पंक्ति और एक कॉलम के क्रॉस-सेक्शन द्वारा बनाई जाती है?","opts":[{"src":"A","text":"वर्कशीट"},{"src":"B","text":"वर्कबुक"},{"src":"C","text":"कॉलम"},{"src":"D","text":"सेल"}],"correct":3},{"n":395,"q":"कौन-सा संरेखण विकल्प पाठ को बाएं और दाएं मार्जिन के बीच समान रूप से रखता है, जिससे दोनों तरफ साफ किनारे बनते हैं?","opts":[{"src":"A","text":"अलाइन लेफ्ट"},{"src":"B","text":"अलाइन राइट"},{"src":"C","text":"सेंटर"},{"src":"D","text":"जस्टिफाई"}],"correct":3},{"n":396,"q":"विंडोज़ में, चयनित आइटम का नाम बदलने के लिए किस फंक्शन कुंजी का उपयोग किया जाता है?","opts":[{"src":"A","text":"F3"},{"src":"B","text":"F4"},{"src":"C","text":"F2"},{"src":"D","text":"F5"}],"correct":2},{"n":397,"q":"GUI के संदर्भ में WYSIWYG का क्या अर्थ है?","opts":[{"src":"A","text":"वेयर यू सेव इट, वेयर यू गेट इट"},{"src":"B","text":"व्हाट यू सी इज़ व्हाट यू गेट"},{"src":"C","text":"विंडोज योर सिस्टम, विंडोज योर ग्राफिक्स"},{"src":"D","text":"राइट योर सॉफ्टवेयर, Right Your Graphics"}],"correct":1},{"n":398,"q":"कथन 1 और कथन 2 पर विचार करें: कथन 1: किसी फ़ाइल को PC से USB ड्राइव में कॉपी करते समय, कॉपी कमांड फ़ाइल को उसके मूल स्थान से हटा देता है, और कट कमांड एक डुप्लिकेट बनाता है। कथन 2: एमएस वर्ड 2019 में डिफ़ॉल्ट लाइन स्पेसिंग 1.15 है, और प्रत्येक पैराग्राफ के बाद डिफ़ॉल्ट स्पेसिंग 10 पॉइंट है। निम्नलिखित में से उपयुक्त विकल्प चुनेंः","opts":[{"src":"A","text":"कथन 1 सत्य है, कथन 2 सत्य है।"},{"src":"B","text":"कथन 1 असत्य है, कथन 2 सत्य है।"},{"src":"C","text":"कथन 1 सत्य है, कथन 2 असत्य है।"},{"src":"D","text":"कथन 1 असत्य है, कथन 2 असत्य है।"}],"correct":1},{"n":399,"q":"ई-गवर्नेस क्या है?","opts":[{"src":"A","text":"एक प्रकार की सरकार जो कंप्यूटर द्वारा संचालित होती है"},{"src":"B","text":"नागरिकों को सरकारी सेवाएँ प्रदान करने के लिए सूचना और संचार प्रौद्योगिकी (आईसीटी) का उपयोग"},{"src":"C","text":"सरकार के लिए एक वेबसाइट"},{"src":"D","text":"एक नई राजनीतिक पार्टी"}],"correct":1},{"n":400,"q":"यूआरएल का सही उदाहरण क्या है?","opts":[{"src":"A","text":"http://www.example.com/index.ht ml"},{"src":"B","text":"index@example.com"},{"src":"C","text":"rscit@vmou.ac.in"},{"src":"D","text":"123@346.com"}],"correct":0},{"n":401,"q":"आप एमएस वर्ड में एक रिपोर्ट पर सहयोग कर रहे हैं। आपको मूल पाठ को स्थायी रूप से हटाए बिना एक वाक्य में बदलाव का सुझाव देना है, ताकि आपका सहकर्मी आपके सुझाव की समीक्षा कर सके। आपको किस सुविधा का उपयोग करना चाहिए?","opts":[{"src":"A","text":"कमेंट्स सुविधा"},{"src":"B","text":"फ़ॉन्ट रंग बदलना"},{"src":"C","text":"हाइलाइट टूल"},{"src":"D","text":"ट्रैक चेंजेस सुविधा"}],"correct":3},{"n":402,"q":"जब आप दो स्क्रीन (जैसे, एक लैपटॉप और एक प्रोजेक्टर) का उपयोग करके प्रस्तुति दे रहे हों, तो 'प्रेजेंटर व्यू' आमतौर पर आपके लैपटॉप स्क्रीन पर क्या दिखाता है?","opts":[{"src":"A","text":"यह ध्यान भटकने से बचाने के लिए एक खाली स्क्रीन दिखाता है।"},{"src":"B","text":"यह ठीक वही दिखाता है जो दर्शक प्रोजेक्टर स्क्रीन पर देखते हैं।"},{"src":"C","text":"यह वर्तमान स्लाइड, अगली स्लाइड, आपके स्पीकर नोट्स और टाइमर दिखाता है।"},{"src":"D","text":"यह केवल आपका डेस्कटॉप दिखाता है, जबकि प्रस्तुति प्रोजेक्टर पर दिखाई देती है।"}],"correct":2},{"n":403,"q":"URL का कौन सा भाग आमतौर पर वेबसाइट के संगठन या उद्देश्य के प्रकार को इंगित करता है (उदाहरण के लिए .com, .edu, .gov)?","opts":[{"src":"A","text":"शीर्ष-स्तरीय डोमेन"},{"src":"B","text":"संसाधन का नाम"},{"src":"C","text":"प्रोटोकॉल"},{"src":"D","text":"उप-डोमेन"}],"correct":0},{"n":404,"q":"यदि आपको किसी एमएस एक्सेल के सेल में #NAME? त्रुटि दिखाई देती है, तो इसका सबसे संभावित कारण क्या है?","opts":[{"src":"A","text":"यह सूत्र किसी संख्या को शून्य से विभाजित करने का प्रयास करता है।"},{"src":"B","text":"सूत्र उस सेल को संदर्भित करता है जो अब मान्य नहीं है या हटा दिया गया है।"},{"src":"C","text":"मान प्रदर्शित करने के लिए कॉलम पर्याप्त चौड़ा नहीं है।"},{"src":"D","text":"एक्सेल फंक्शन में पाठ को नहीं पहचानता है, जैसे कि गलत वर्तनी वाला फ़ंक्शन नाम।"}],"correct":3},{"n":405,"q":"राजस्थान के नागरिकों के लिए सिंगल साइन-ऑन (एसएसओ) सुविधा का मुख्य लाभ क्या है?","opts":[{"src":"A","text":"इसके लिए विभिन्न विभागों के लिए अनेक उपयोगकर्ता आईडी और पासवर्ड की आवश्यकता होती है।"},{"src":"B","text":"यह एकल उपयोगकर्ता आईडी और पासवर्ड के साथ कई विभागों में डिजिटल सेवाओं तक पहुँच को सरल बनाता है।"},{"src":"C","text":"यह केवल ई-मित्र सेवाओं तक पहुँच की अनुमति देता है।"},{"src":"D","text":"इससे हेल्पडेस्क की लागत बढ़ जाती है।"}],"correct":1},{"n":406,"q":"ई-मित्र क्या है?","opts":[{"src":"A","text":"नागरिकों के प्रश्नों के उत्तर देने के लिए एक चैटबॉट"},{"src":"B","text":"एक नए प्रकार का एटीएम"},{"src":"C","text":"राजस्थान सरकार की एक ई-गवर्नेस पहल"},{"src":"D","text":"एक सरकारी ई-कॉमर्स वेबसाइट"}],"correct":2},{"n":407,"q":"जैसा कि दस्तावेज़ में बताया गया है, निम्नलिखित में से कौन सा एंड्रॉइड डिवाइस पर उपलब्ध स्क्रीन (लॉक) विकल्प नहीं है?","opts":[{"src":"A","text":"पैटर्न"},{"src":"B","text":"पिन"},{"src":"C","text":"फिंगरप्रिंट"},{"src":"D","text":"पासवर्ड"}],"correct":3},{"n":408,"q":"क्रेडिट कार्ड से ऑनलाइन भुगतान करते समय, उपयोगकर्ता की सुरक्षा के लिए वेबसाइट के एड्रेस बार के संबंध में क्या सुनिश्चित करना चाहिए?","opts":[{"src":"A","text":"यह \"http://\" से शुरू होता है।"},{"src":"B","text":"इसमें एक (लॉक) प्रतीक है और \"HTTPS\" लिखा है।"},{"src":"C","text":"यह व्यापारी का पूरा बैंक खाता नंबर दिखाता है।"},{"src":"D","text":"इसमें विवरण दर्ज करने के लिए एक पॉप- अप विंडो है।"}],"correct":1},{"n":409,"q":"ईमेल भेजने के लिए किस प्रोटोकॉल का उपयोग किया जाता है?","opts":[{"src":"A","text":"HTTP"},{"src":"B","text":"FTP"},{"src":"C","text":"WWW"},{"src":"D","text":"SMTP"}],"correct":3},{"n":410,"q":"लिबरऑफिस (Libre Office) का कौन सा घटक एक सुविधा संपन्न वर्ड प्रोसेसर है?","opts":[{"src":"A","text":"कैल्क"},{"src":"B","text":"इम्प्रेस"},{"src":"C","text":"राइटर"},{"src":"D","text":"ड्रॉ"}],"correct":2},{"n":411,"q":"आपका कंप्यूटर बहुत धीरे चल रहा है। इसे रीस्टार्ट करने के अलावा, अस्थायी फाइलें हटाने और डिस्क स्पेस खाली करने के लिए आप कौन सी आसान रखरखाव सुविधा चला सकते हैं?","opts":[{"src":"A","text":"एंटीवायरस स्कैन"},{"src":"B","text":"डिस्क क्लीनअप"},{"src":"C","text":"कंट्रोल पैनल"},{"src":"D","text":"डिस्क डिफ्रैगमेंटर"}],"correct":1},{"n":412,"q":"\"इन्सर्ट” टैब के अंतर्गत कौन सी सुविधा किसी प्रोसेस, चक्र या पदानुक्रम का दृश्य प्रतिनिधित्व बनाने के लिए उपयोग की जाती है?","opts":[{"src":"A","text":"चार्ट"},{"src":"B","text":"शेप"},{"src":"C","text":"वर्डआर्ट"},{"src":"D","text":"स्मार्टआर्ट"}],"correct":2},{"n":413,"q":"पावरपॉइंट में कौन सा दृश्य आपकी स्लाइडों के क्रम को पुनः व्यवस्थित करने के लिए सर्वोत्तम है?","opts":[{"src":"A","text":"नॉर्मल व्यू"},{"src":"B","text":"स्लाइड सॉर्टर व्यू"},{"src":"C","text":"रीडिंग व्यू"},{"src":"D","text":"आउटलाइन व्यू"}],"correct":1},{"n":414,"q":"किसी टीम प्रोजेक्ट के लिए माइक्रोसॉफ्ट वर्ड की पारंपरिक, ऑफलाइन स्थापना की तुलना में गूगल डॉक्स का उपयोग करने का सबसे महत्वपूर्ण लाभ क्या है?","opts":[{"src":"A","text":"इसमें व्यावसायिक मुद्रण के लिए अधिक उन्नत और जटिल फॉर्मेटिंग विकल्प हैं।"},{"src":"B","text":"इसका उपयोग करने के लिए इंटरनेट कनेक्शन की आवश्यकता नहीं है।"},{"src":"C","text":"यह डिफ़ॉल्ट रूप से फाइलों को सीधे आपके कंप्यूटर की हार्ड ड्राइव पर सहेजता है।"},{"src":"D","text":"यह एकाधिक उपयोगकर्ताओं को एक ही दस्तावेज़ को वास्तविक समय में एक साथ संपादित करने की अनुमति देता है।"}],"correct":3},{"n":415,"q":"विंडोज 10 के संदर्भ में सीडी या डीवीडी को \"बर्न\" करने का क्या अर्थ है?","opts":[{"src":"A","text":"गर्मी से डिस्क को नष्ट करना"},{"src":"B","text":"डिस्क पर सामग्री / डेटा लिखना या कॉपी करना"},{"src":"C","text":"खरोंच हटाने के लिए डिस्क की सफाई करना"},{"src":"D","text":"डिस्क पर डेटा एन्क्रिप्ट करना"}],"correct":1},{"n":416,"q":"आपको कई आसन्न सेल (जैसे A1, B1, C1) की सामग्री को एक बड़े कक्ष में संयोजित कर केंद्र में लाना है। आप किस सुविधा का उपयोग करेंगे?","opts":[{"src":"A","text":"ब्रैप टेक्स्ट"},{"src":"B","text":"मर्ज एंड सेंटर"},{"src":"C","text":"अलाइनमेंट सेटिंग्स"},{"src":"D","text":"इंसर्ट सेल्स"}],"correct":1},{"n":417,"q":"डिजिटल हस्ताक्षर क्या है?","opts":[{"src":"A","text":"आपके हस्तलिखित हस्ताक्षर की स्कैन की गई छवि"},{"src":"B","text":"आपके कंप्यूटर के लिए एक पासवर्ड"},{"src":"C","text":"यह आश्वासन देता है कि संदेश किसी ज्ञात प्रेषक ने बनाया है तथा पारगमन के दौरान उसमें कोई परिवर्तन नहीं किया गया है।"},{"src":"D","text":"एक विशेष फ़ॉन्ट जो आपकी लिखावट जैसा दिखता है।"}],"correct":2},{"n":418,"q":"निम्नलिखित में से कौन मोबाइल ऑपरेटिंग सिस्टम के उदाहरण है?","opts":[{"src":"A","text":"लिनक्स, यूनिक्स, क्रोमियम"},{"src":"B","text":"विंडोज़, आईओएस, एंड्रॉइड"},{"src":"C","text":"क्रोम, ओपेरा, ब्रेव"},{"src":"D","text":"कंपाइलर, इंटरप्रेटर, असेंबलर"}],"correct":1},{"n":419,"q":"मॉडेम क्या है?","opts":[{"src":"A","text":"कंप्यूटर मेमोरी का एक प्रकार"},{"src":"B","text":"एक उपकरण जो कंप्यूटर को इंटरनेट से कनेक्ट करने के लिए सिग्नल को मॉड्यूलेट और डीमॉड्यूलेट करता है।"},{"src":"C","text":"एक प्रकार का कंप्यूटर मॉनिटर"},{"src":"D","text":"एक प्रकार का कंप्यूटर सॉफ्टवेयर"}],"correct":1},{"n":420,"q":"आप अपने परिवार के किसी सदस्य के साथ, जो दूसरे शहर में रहता है, फोटो का एक बड़ा संग्रह साझा करना चाहते हैं। इसके लिए सबसे व्यावहारिक इंटरनेट एप्लिकेशन कौन सा है?","opts":[{"src":"A","text":"इन्हें यूएसबी ड्राइव में सेव करें और मेल करें।"},{"src":"B","text":"फोटो को गूगल ड्राइव या ड्रॉपबॉक्स जैसी क्लाउड स्टोरेज सेवा पर अपलोड करें और लिंक साझा करें।"},{"src":"C","text":"सभी फोटो एक ही ईमेल में संलग्न करें।"},{"src":"D","text":"सभी तस्वीरें सोशल मीडिया साइट पर पोस्ट करें।"}],"correct":1},{"n":421,"q":"कॉलम A में दिए गए सॉफ्टवेयर प्रकार का मिलान कॉलम B में दिए गए उसके विवरण से करें: कॉलम A कॉलम B I) ऑपरेटिंग सिस्टम a. वेबसाइट ब्राउज करने के लिए उपयोग किया जाता है II) वेब ब्राउजर b. कंप्यूटर को मैलवेयर से बचाता है III) एंटीवायरस c. सभी हार्डवेयर और सॉफ्टवेयर का प्रबंधन करता है IV) स्प्रेडशीट d. गणना और डेटा विश्लेषण के लिए उपयोग किया जाता है निम्नलिखित में से सही मिलान चुनेंः","opts":[{"src":"A","text":"i-c, ii-a, iii-b, iv-d"},{"src":"B","text":"i-a, ii-c, iii-d, iv-b"},{"src":"C","text":"i-c, ii-b, iii-d, iv-a"},{"src":"D","text":"i-d, ii-a, iii-b, iv-c"}],"correct":0},{"n":422,"q":"अपने ब्राउज़िंग इतिहास को संग्रहित होने से रोकने के लिए आपको कौनसी ब्राउज़र सेटिंग का उपयोग करना चाहिए?","opts":[{"src":"A","text":"रीसेट सेटिंग्स"},{"src":"B","text":"पृष्ठ को बुकमार्क करें"},{"src":"C","text":"इन्कॉग्निटो / प्राइवेट मोड"},{"src":"D","text":"केवल कुकीज़ साफ करें"}],"correct":2},{"n":423,"q":"आपने किसी शीर्षक पर एक विशिष्ट फॉन्ट शैली और आकार लागू किया है, और अब आप उसी फॉर्मेटिंग को पाठ के किसी अन्य भाग पर लागू करना चाहते हैं, बिना सभी विकल्पों को फिर से मैन्युअल रूप से चुनें। इस उद्देश्य के लिए कौन सा टूल डिज़ाइन किया गया है?","opts":[{"src":"A","text":"क्लियर फॉर्मेटिंग"},{"src":"B","text":"फॉर्मेट पेंटर"},{"src":"C","text":"टेक्स्ट इफेक्ट्स"},{"src":"D","text":"स्टाइल्स"}],"correct":1},{"n":424,"q":"रैम (RAM) का क्या अर्थ है?","opts":[{"src":"A","text":"रैंडम एक्सेस मेमोरी"},{"src":"B","text":"रेडी एक्सेस मॉड्यूल"},{"src":"C","text":"रीड एक्सेस मेमोरी"},{"src":"D","text":"रैपिड एक्शन मेमोरी"}],"correct":0},{"n":425,"q":"आपको अपनी पूरी टीम को एक ईमेल भेजना है, लेकिन आप अपने मैनेजर को भी इसमें शामिल करना चाहते हैं ताकि वे संदेश देख सकें और टीम के बाकी सदस्यों को पता न चले। आपको अपने मैनेजर का ईमेल पता कहाँ लिखना चाहिए?","opts":[{"src":"A","text":"सीसी (कार्बन कॉपी)"},{"src":"B","text":"विषय (सब्जेक्ट)"},{"src":"C","text":"बीसीसी"},{"src":"D","text":"टू"}],"correct":2},{"n":426,"q":"निम्नलिखित कथनों में से कौन सही है?","opts":[{"src":"A","text":"इंटरनेट और वर्ल्ड वाइड वेब (www) एक ही चीज के दो अलग-अलग नाम हैं।"},{"src":"B","text":"आईएसपी (इंटरनेट सेवा प्रदाता) एक प्रकार का दुर्भावनापूर्ण सॉफ्टवेयर प्रोग्राम है जो आपके कंप्यूटर को धीमा कर देता है।"},{"src":"C","text":"यूआरएल (यूनिफॉर्म रिसोर्स लोकेटर) एक सॉफ्टवेयर प्रोग्राम है जिसका उपयोग ईमेल भेजने और प्राप्त करने के लिए किया जाता है।"},{"src":"D","text":"वेब ब्राउजर एक सॉफ्टवेयर अनुप्रयोग है जिसका उपयोग वेबसाइटों तक पहुँचने और उन्हें प्रदर्शित करने के लिए किया जाता है।"}],"correct":3},{"n":427,"q":"आप आधुनिक पीसी पर उपलब्ध सबसे आम वायर्ड कनेक्शन का उपयोग करके प्रिंटर को अपने कंप्यूटर से कनेक्ट करना चाहते हैं। आप किस पोर्ट का उपयोग करेंगे?","opts":[{"src":"A","text":"एचडीएमआई पोर्ट"},{"src":"B","text":"वीजीए पोर्ट"},{"src":"C","text":"यूएसबी पोर्ट"},{"src":"D","text":"पावर पोर्ट"}],"correct":2}];
+const STORAGE_KEY = "rscit_pro_mock_301_427_v1";
+const DURATION = 127 * 60;
+const $ = id => document.getElementById(id);
+let state = {answers:{}, skipped:[], current:0, startedAt:null, endAt:null, finished:false};
+let timerHandle = null, reviewMode = false, retryMode = false, reviewList = [], retryList = [];
+let currentTimeLeft = DURATION;
+
+function loadState(){
+  try{
+    const raw=localStorage.getItem(STORAGE_KEY);
+    if(raw){const saved=JSON.parse(raw);state={...state,...saved};}
+  }catch(e){console.warn("Progress restore failed",e);}
+}
+function saveState(){
+  try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch(e){console.warn("Progress save failed",e);}
+}
+function getStats(){
+  let attempted=0,correct=0,wrong=0;
+  QUESTIONS.forEach(q=>{
+    if(Object.prototype.hasOwnProperty.call(state.answers,q.n)){
+      attempted++;
+      if(state.answers[q.n]===q.correct)correct++;else wrong++;
+    }
+  });
+  const skipped=state.skipped.filter(n=>!Object.prototype.hasOwnProperty.call(state.answers,n)).length;
+  return {attempted,correct,wrong,skipped,remaining:QUESTIONS.length-attempted-skipped,unattempted:QUESTIONS.length-attempted};
+}
+function fmt(sec){
+  sec=Math.max(0,Math.floor(sec));
+  const h=Math.floor(sec/3600),m=Math.floor((sec%3600)/60),s=sec%60;
+  return h>0?`${String(h).padStart(2,"0")}:${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`:`${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+}
+function getTimeLeft(){
+  if(!state.endAt)return DURATION;
+  return Math.max(0,Math.ceil((state.endAt-Date.now())/1000));
+}
+function startTimer(){
+  clearInterval(timerHandle);
+  if(state.finished||reviewMode||retryMode||!state.endAt)return;
+  timerHandle=setInterval(()=>{
+    currentTimeLeft=getTimeLeft();
+    $("sTime").textContent=fmt(currentTimeLeft);
+    if(currentTimeLeft<=0){finishTest(true);return;}
+  },1000);
+}
+function showSection(name){
+  $("welcome").classList.toggle("hidden",name!=="welcome");
+  $("test").classList.toggle("hidden",name!=="test");
+  $("result").classList.toggle("hidden",name!=="result");
+}
+function activeQuestions(){
+  if(reviewMode)return reviewList;
+  if(retryMode)return retryList;
+  return QUESTIONS.map(q=>q.n);
+}
+function currentQuestion(){
+  const ids=activeQuestions();
+  const n=ids[Math.min(state.current,ids.length-1)];
+  return QUESTIONS.find(q=>q.n===n)||QUESTIONS[0];
+}
+function updateDashboard(){
+  const s=getStats();
+  $("sTotal").textContent=reviewMode?reviewList.length:retryMode?retryList.length:127;
+  $("sAttempted").textContent=s.attempted;
+  $("sCorrect").textContent=s.correct;
+  $("sWrong").textContent=s.wrong;
+  $("sRemaining").textContent=s.remaining;
+  currentTimeLeft=getTimeLeft();
+  $("sTime").textContent=(reviewMode||retryMode)?"—":fmt(currentTimeLeft);
+  const done=s.attempted+s.skipped;
+  const pct=Math.round(done/127*100);
+  $("progressText").textContent=`${done} / 127 · ${pct}%`;
+  $("progressFill").style.width=pct+"%";
+}
+function questionWarning(n){
+  if(n===301)return '<div class="notice"><strong>PDF में मुद्रित विकल्प-लेबल:</strong> C, C, D, D. पीला Highlight पहला विकल्प है। मूल लेबल और क्रम जस का तस रखा गया है।</div>';
+  if(n===315)return '<div class="notice"><strong>PDF स्रोत में:</strong> विकल्प D का वाक्य “सुरक्षा उपायों के बारे में जानने के लिए वेबसाइट” पर ही समाप्त होता है। आगे का पाठ उपलब्ध नहीं है।</div>';
+  return "";
+}
+function renderQuestion(){
+  const ids=activeQuestions();
+  if(!ids.length){showResults();return;}
+  state.current=Math.max(0,Math.min(state.current,ids.length-1));
+  const q=currentQuestion(), selected=state.answers[q.n];
+  $("qNumber").textContent=`प्रश्न ${q.n}`;
+  $("qMode").textContent=reviewMode?"गलत उत्तरों की समीक्षा":retryMode?"गलत प्रश्नों का पुनः प्रयास":"प्रत्येक प्रश्न 1 अंक";
+  $("questionText").textContent=q.q;
+  $("questionNotice").innerHTML=questionWarning(q.n);
+  $("feedback").innerHTML="";
+  $("options").innerHTML="";
+  q.opts.forEach((o,i)=>{
+    const b=document.createElement("button");
+    b.type="button";b.className="option";
+    const label=document.createElement("span");label.className="opt-label";label.textContent=o.src;
+    const txt=document.createElement("span");txt.className="option-text";txt.textContent=o.text;
+    b.append(label,txt);
+    if(selected!==undefined){
+      if(i===q.correct)b.classList.add("correct");
+      else if(i===selected)b.classList.add("wrong");
+      b.disabled=true;
+    }else if(reviewMode){b.disabled=true;}
+    else b.addEventListener("click",()=>selectAnswer(q.n,i));
+    if(reviewMode||selected!==undefined){
+      if(i===q.correct&&selected!==undefined){
+        $("feedback").innerHTML='<div class="feedback good">✓ सही उत्तर: '+o.src+'. '+escapeHtml(o.text)+'</div>';
+      }else if(i===selected&&selected!==q.correct){
+        $("feedback").innerHTML='<div class="feedback bad">✕ आपका उत्तर गलत है। सही उत्तर: '+q.opts[q.correct].src+'. '+escapeHtml(q.opts[q.correct].text)+'</div>';
+      }
+    }
+    $("options").appendChild(b);
+  });
+  if(reviewMode&&selected===undefined){
+    $("feedback").innerHTML='<div class="feedback bad">इस प्रश्न का उत्तर नहीं दिया गया था। सही उत्तर: '+q.opts[q.correct].src+'. '+escapeHtml(q.opts[q.correct].text)+'</div>';
+  }
+  $("prevBtn").disabled=state.current===0;
+  $("nextBtn").disabled=state.current>=ids.length-1;
+  $("skipBtn").disabled=reviewMode;
+  $("skipBtn").textContent=reviewMode?"छोड़ें":"छोड़ें";
+  renderGrid();
+  updateDashboard();
+}
+function escapeHtml(s){
+  return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function selectAnswer(n,i){
+  if(reviewMode||Object.prototype.hasOwnProperty.call(state.answers,n))return;
+  state.answers[n]=i;
+  state.skipped=state.skipped.filter(x=>x!==n);
+  saveState();renderQuestion();
+}
+function renderGrid(){
+  const grid=$("questionGrid");grid.innerHTML="";
+  const ids=activeQuestions();
+  ids.forEach((n,index)=>{
+    const q=QUESTIONS.find(x=>x.n===n),b=document.createElement("button");
+    b.className="q-jump";b.textContent=n;
+    if(index===state.current)b.classList.add("current");
+    if(Object.prototype.hasOwnProperty.call(state.answers,n)){
+      b.classList.add(state.answers[n]===q.correct?"correct":"wrong");
+    }else if(state.skipped.includes(n))b.classList.add("skipped");
+    b.addEventListener("click",()=>{state.current=index;saveState();renderQuestion();window.scrollTo({top:0,behavior:"smooth"});});
+    grid.appendChild(b);
+  });
+}
+function move(delta){
+  const ids=activeQuestions();
+  state.current=Math.max(0,Math.min(ids.length-1,state.current+delta));
+  saveState();renderQuestion();window.scrollTo({top:0,behavior:"smooth"});
+}
+function skipQuestion(){
+  if(reviewMode)return;
+  const q=currentQuestion();
+  if(!Object.prototype.hasOwnProperty.call(state.answers,q.n)&&!state.skipped.includes(q.n)){
+    state.skipped.push(q.n);
+  }
+  move(1);saveState();
+}
+function beginTest(){
+  if(!state.startedAt){
+    state.startedAt=Date.now();state.endAt=Date.now()+DURATION*1000;state.finished=false;
+  }
+  reviewMode=false;retryMode=false;showSection("test");renderQuestion();startTimer();saveState();
+}
+function requestEnd(){
+  if(reviewMode){showResults();return;}
+  if(retryMode){state.finished=true;state.finishedAt=Date.now();saveState();showResults();return;}
+  const s=getStats();
+  $("modalText").textContent=`Attempted: ${s.attempted} · Correct: ${s.correct} · Wrong: ${s.wrong} · Unattempted: ${s.unattempted}. क्या आप टेस्ट समाप्त करना चाहते हैं?`;
+  $("confirmModal").classList.remove("hidden");
+}
+function finishTest(auto=false){
+  clearInterval(timerHandle);
+  state.finished=true;state.finishedAt=Date.now();saveState();
+  $("confirmModal").classList.add("hidden");
+  showResults();
+}
+function showResults(){
+  clearInterval(timerHandle);
+  reviewMode=false;retryMode=false;
+  showSection("result");
+  const s=getStats(),score=s.correct,percent=score/127*100,accuracy=s.attempted?score/s.attempted*100:0;
+  $("scoreValue").textContent=score;
+  $("scoreRing").style.setProperty("--score",(percent*3.6)+"deg");
+  $("rAttempted").textContent=s.attempted;$("rCorrect").textContent=s.correct;$("rWrong").textContent=s.wrong;
+  $("rUnattempted").textContent=s.unattempted;$("rPercent").textContent=percent.toFixed(1)+"%";
+  $("rAccuracy").textContent=accuracy.toFixed(1)+"%";$("rSkipped").textContent=s.skipped;
+  let taken=state.startedAt?(state.finishedAt||Date.now())-state.startedAt:0;
+  taken=Math.max(0,Math.floor(taken/1000));
+  $("rTime").textContent=fmt(taken);
+  $("performance").textContent=percent>=80?"उत्कृष्ट प्रदर्शन · आपकी तैयारी मजबूत है।":percent>=60?"अच्छा प्रयास · थोड़े और अभ्यास से बेहतर परिणाम मिलेगा।":percent>=40?"औसत प्रदर्शन · गलत प्रश्नों का दोबारा अभ्यास करें।":"अधिक अभ्यास की आवश्यकता है · Review और Retry का उपयोग करें।";
+  $("correctBar").style.width=(s.correct/127*100)+"%";$("wrongBar").style.width=(s.wrong/127*100)+"%";$("skipBar").style.width=(s.unattempted/127*100)+"%";
+  $("correctCount").textContent=s.correct;$("wrongCount").textContent=s.wrong;$("skipCount").textContent=s.unattempted;
+  const wrong=QUESTIONS.filter(q=>Object.prototype.hasOwnProperty.call(state.answers,q.n)&&state.answers[q.n]!==q.correct);
+  const wrongList=$("wrongList");wrongList.innerHTML="";
+  if(!wrong.length)wrongList.innerHTML='<p class="muted-note">कोई गलत उत्तर नहीं। बहुत बढ़िया!</p>';
+  wrong.forEach(q=>{
+    const chosen=q.opts[state.answers[q.n]],right=q.opts[q.correct];
+    const d=document.createElement("div");d.className="review-item";
+    d.innerHTML=`<strong>Q.${q.n}:</strong> ${escapeHtml(q.q)}<br><span class="badtext">आपका उत्तर (${chosen.src}): ${escapeHtml(chosen.text)}</span><br><span class="goodtext">सही उत्तर (${right.src}): ${escapeHtml(right.text)}</span>`;
+    wrongList.appendChild(d);
+  });
+  const skipped=QUESTIONS.filter(q=>!Object.prototype.hasOwnProperty.call(state.answers,q.n));
+  const skippedList=$("skippedList");skippedList.innerHTML="";
+  if(!skipped.length)skippedList.innerHTML='<p class="muted-note">कोई अनुत्तरित प्रश्न नहीं।</p>';
+  skipped.forEach(q=>{
+    const d=document.createElement("div");d.className="review-item";
+    d.innerHTML=`<strong>Q.${q.n}:</strong> ${escapeHtml(q.q)}<br><span class="goodtext">सही उत्तर (${q.opts[q.correct].src}): ${escapeHtml(q.opts[q.correct].text)}</span>${state.skipped.includes(q.n)?' <span class="q-mark">· छोड़ा गया</span>':''}`;
+    skippedList.appendChild(d);
+  });
+  $("reviewBtn").disabled=!wrong.length;
+  $("retryBtn").disabled=!wrong.length;
+  saveState();
+}
+function reviewWrong(){
+  reviewList=QUESTIONS.filter(q=>Object.prototype.hasOwnProperty.call(state.answers,q.n)&&state.answers[q.n]!==q.correct).map(q=>q.n);
+  if(!reviewList.length)return;
+  reviewMode=true;retryMode=false;state.current=0;showSection("test");renderQuestion();window.scrollTo({top:0,behavior:"smooth"});
+}
+function retryWrong(){
+  retryList=QUESTIONS.filter(q=>Object.prototype.hasOwnProperty.call(state.answers,q.n)&&state.answers[q.n]!==q.correct).map(q=>q.n);
+  if(!retryList.length)return;
+  retryList.forEach(n=>{delete state.answers[n];state.skipped=state.skipped.filter(x=>x!==n);});
+  retryMode=true;reviewMode=false;state.current=0;state.finished=false;state.finishedAt=null;
+  showSection("test");renderQuestion();saveState();window.scrollTo({top:0,behavior:"smooth"});
+}
+function restartTest(){
+  if(!confirm("पूरा टेस्ट रीस्टार्ट करें? मौजूदा प्रगति हट जाएगी।"))return;
+  clearInterval(timerHandle);
+  state={answers:{},skipped:[],current:0,startedAt:null,endAt:null,finished:false};
+  reviewMode=false;retryMode=false;reviewList=[];retryList=[];
+  try{localStorage.removeItem(STORAGE_KEY);}catch(e){}
+  showSection("welcome");$("startBtn").textContent="START TEST";
+}
+$("startBtn").addEventListener("click",beginTest);
+$("prevBtn").addEventListener("click",()=>move(-1));
+$("nextBtn").addEventListener("click",()=>move(1));
+$("skipBtn").addEventListener("click",skipQuestion);
+$("endBtn").addEventListener("click",requestEnd);
+$("cancelEnd").addEventListener("click",()=>$("confirmModal").classList.add("hidden"));
+$("confirmEnd").addEventListener("click",()=>finishTest(false));
+$("reviewBtn").addEventListener("click",reviewWrong);
+$("retryBtn").addEventListener("click",retryWrong);
+$("restartBtn").addEventListener("click",restartTest);
+
+loadState();
+if(state.finished){showResults();}
+else if(state.startedAt){
+  if(getTimeLeft()<=0){finishTest(true);}
+  else {showSection("test");renderQuestion();startTimer();$("startBtn").textContent="RESUME TEST";}
+}else{showSection("welcome");}
+</script>
+</body>
+</html>
